@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "dataset_sha256": {
+    "UNSW_NB15_training-set.csv": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+    "UNSW_NB15_testing-set.csv": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559"
+  },
+  "baseline_model": "xgboost",
+  "model_sha256": "5b3ac11022334e232e2912ef2612d4907b92c2a0dbfc7c1527ad54c220db6771",
+  "volume_cutoffs_development": [
+    880.0,
+    1984.0,
+    11748.0
+  ],
+  "group_min_rows": 100,
+  "odds_min_per_class": 30,
+  "shap_validation_n": 500,
+  "permutation_validation_n": 2000,
+  "permutation_repeats": 3,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "xgboost": "3.1.3",
+    "shap": "0.50.0"
+  }
+}

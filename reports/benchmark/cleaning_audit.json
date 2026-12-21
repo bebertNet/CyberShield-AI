@@ -1,0 +1,12 @@
+{
+  "original_train": 175341,
+  "conflicting_patterns": 229,
+  "conflicting_rows_removed": 940,
+  "redundant_rows_removed": 73590,
+  "clean_train": 100811,
+  "development": 75608,
+  "validation": 25203,
+  "official_test": 82332,
+  "overlap_test_rows": 8541,
+  "unseen_test": 73791
+}

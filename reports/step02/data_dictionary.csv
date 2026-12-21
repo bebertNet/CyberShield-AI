@@ -1,0 +1,46 @@
+variable,dtype,role,unit_or_encoding,description,observed_values_or_range,train_unique,test_unique
+id,int64,Identifier (exclude),identifier; excluded,Row identifier,1 to 175341,175341,82332
+dur,float64,Predictor,seconds,Flow duration,0 to 59.999989,74039,39888
+proto,object,Predictor,category,Network protocol,3pc | a/n | aes-sp3-d | any | argus | aris | arp | ax.25 | bbn-rcc | bna | br-sat-mon | cbt | cftp | chaos | compaq-peer | cphb | cpnx | crtp | crudp | dcn | ddp | ddx | dgp | egp | eigrp | emcon | encap | etherip | fc | fire | ggp | gmtp | gre | hmp | i-nlsp | iatp | ib | icmp | idpr | idpr-cmtp | idrp | ifmp | igmp | igp | il | ip | ipcomp | ipcv | ipip | iplt | ipnip | ippc | ipv6 | ipv6-frag | ipv6-no | ipv6-opts | ipv6-route | ipx-n-ip | irtp | isis | iso-ip | iso-tp4 | kryptolan | l2tp | larp | leaf-1 | leaf-2 | merit-inp | mfe-nsp | mhrp | micp | mobile | mtp | mux | narp | netblt | nsfnet-igp | nvp | ospf | pgm | pim | pipe | pnni | pri-enc | prm | ptp | pup | pvp | qnx | rdp | rsvp | rtp | rvd | sat-expak | sat-mon | sccopmce | scps | sctp | sdrp | secure-vmtp | sep | skip | sm | smp | snp | sprite-rpc | sps | srp | st2 | stp | sun-nd | swipe | tcf | tcp | tlsp | tp++ | trunk-1 | trunk-2 | ttp | udp | unas | uti | vines | visa | vmtp | vrrp | wb-expak | wb-mon | wsn | xnet | xns-idp | xtp | zero,133,131
+service,object,Predictor,category,Application service (dash denotes unspecified),- | dhcp | dns | ftp | ftp-data | http | irc | pop3 | radius | smtp | snmp | ssh | ssl,13,13
+state,object,Predictor,category,Connection state,ACC | CLO | CON | ECO | FIN | INT | PAR | REQ | RST | URN | no,9,7
+spkts,int64,Predictor,packets,Source-to-destination packets,1 to 10646,480,420
+dpkts,int64,Predictor,packets,Destination-to-source packets,0 to 11018,443,436
+sbytes,int64,Predictor,bytes,Source-to-destination bytes,24 to 14355774,7214,4489
+dbytes,int64,Predictor,bytes,Destination-to-source bytes,0 to 14657531,6660,4034
+rate,float64,Predictor,packets/second,Packet rate,0 to 1000000.003,76991,40616
+sttl,int64,Predictor,TTL count,Source time to live,0 to 255,11,11
+dttl,int64,Predictor,TTL count,Destination time to live,0 to 254,6,8
+sload,float64,Predictor,bits/second,Source bit rate,0 to 5988000256,80885,42873
+dload,float64,Predictor,bits/second,Destination bit rate,0 to 22422730,77474,40614
+sloss,int64,Predictor,packets,Source packets lost or retransmitted,0 to 5319,409,253
+dloss,int64,Predictor,packets,Destination packets lost or retransmitted,0 to 5507,370,311
+sinpkt,float64,Predictor,milliseconds,Source interpacket interval,0 to 84371.496,76161,39970
+dinpkt,float64,Predictor,milliseconds,Destination interpacket interval,0 to 57739.24,74245,37617
+sjit,float64,Predictor,milliseconds,Source jitter,0 to 1483830.917,77532,39944
+djit,float64,Predictor,milliseconds,Destination jitter,0 to 463199.2401,76831,38381
+swin,int64,Predictor,dataset numeric value,Source TCP window advertisement,0 to 255,13,11
+stcpb,int64,Predictor,sequence number,Source TCP base sequence number,0 to 4294958913,75265,39219
+dtcpb,int64,Predictor,sequence number,Destination TCP base sequence number,0 to 4294881924,75089,39108
+dwin,int64,Predictor,dataset numeric value,Destination TCP window advertisement,0 to 255,7,14
+tcprtt,float64,Predictor,seconds,TCP handshake round-trip time,0 to 3.821465,43319,26130
+synack,float64,Predictor,seconds,SYN to SYN-ACK time,0 to 3.226788,40142,24934
+ackdat,float64,Predictor,seconds,SYN-ACK to ACK time,0 to 2.928778,37708,24020
+smean,int64,Predictor,bytes,Mean source packet size,24 to 1504,1357,1282
+dmean,int64,Predictor,bytes,Mean destination packet size,0 to 1500,1328,1222
+trans_depth,int64,Predictor,count,HTTP transaction depth,0 to 172,11,8
+response_body_len,int64,Predictor,bytes,HTTP response body length,0 to 6558056,2386,1190
+ct_srv_src,int64,Predictor,count,Recent flows sharing source address and service,1 to 63,52,57
+ct_state_ttl,int64,Predictor,count,Flows with matching state and TTL ranges,0 to 6,5,7
+ct_dst_ltm,int64,Predictor,count,Recent flows sharing destination address,1 to 59,50,50
+ct_src_dport_ltm,int64,Predictor,count,Recent flows sharing source and destination port,1 to 59,47,50
+ct_dst_sport_ltm,int64,Predictor,count,Recent flows sharing destination and source port,1 to 46,32,33
+ct_dst_src_ltm,int64,Predictor,count,Recent flows sharing source and destination addresses,1 to 65,54,57
+is_ftp_login,int64,Predictor,dataset numeric value,FTP login indicator/counter as encoded,0 | 1 | 2 | 4,4,3
+ct_ftp_cmd,int64,Predictor,count,FTP command count,0 to 4,4,3
+ct_flw_http_mthd,int64,Predictor,count,HTTP method count,0 to 30,11,8
+ct_src_ltm,int64,Predictor,count,Recent flows sharing source address,1 to 60,50,50
+ct_srv_dst,int64,Predictor,count,Recent flows sharing destination address and service,1 to 62,52,57
+is_sm_ips_ports,int64,Predictor,0 or 1,Same source/destination address and port indicator,0 | 1,2,2
+attack_cat,object,Audit label (exclude),category; excluded,Attack family or Normal,Analysis | Backdoor | DoS | Exploits | Fuzzers | Generic | Normal | Reconnaissance | Shellcode | Worms,10,10
+label,int64,Target,0 normal; 1 attack,Binary target,0 | 1,2,2

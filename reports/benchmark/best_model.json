@@ -1,0 +1,5 @@
+{
+  "model": "xgboost",
+  "threshold": 0.6229332089424133,
+  "pca_20_variance": 0.9742218769610439
+}
