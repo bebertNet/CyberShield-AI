@@ -1,0 +1,12 @@
+[deployment]
+name = "CyberShield AI"
+# Use the original validation-selected threshold in the saved model by default.
+default_threshold = "saved"
+allow_threshold_simulation = true
+simulation_cutoffs = [0.5, 0.9]
+max_rows = 100000
+max_upload_mib = 64
+enable_local_test = true
+# Optional fingerprint of a trusted, locally trained model (64 hex characters).
+# Obtain with: sha256sum models/step04/best_model.joblib
+expected_model_sha256 = ""

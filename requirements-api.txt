@@ -1,0 +1,5 @@
+# Add to the already working Step 8 environment; avoid changing core model libraries.
+fastapi==0.121.3
+uvicorn==0.38.0
+httpx==0.28.1
+ruff==0.14.5

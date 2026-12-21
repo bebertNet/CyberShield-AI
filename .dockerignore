@@ -1,0 +1,10 @@
+**
+!api.py
+!src/
+!src/*.py
+!configs/
+!configs/deployment.toml
+!requirements-api.txt
+!requirements-container.txt
+!runs/
+!runs/requirements-runtime-local.txt

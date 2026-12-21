@@ -1,0 +1,29 @@
+name: Deployment checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements-container.txt
+            requirements-api.txt
+            requirements-deployment.txt
+      - name: Install reference-compatible runtime
+        run: python -m pip install -r requirements-container.txt -r requirements-api.txt -r requirements-deployment.txt
+      - name: Check package compatibility
+        run: python -m pip check
+      - name: Lint for syntax and undefined names
+        run: ruff check --select E9,F63,F7,F82 api.py app_api.py src/inference.py src/monitoring.py src/deployment.py src/experiment_tracking.py src/run_experiment.py src/capture_runtime.py tests/
+      - name: Run unit and API tests
+        run: python -m unittest discover -s tests -v

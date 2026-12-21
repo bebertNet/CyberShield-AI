@@ -150,3 +150,19 @@ python -m streamlit run app.py --server.address 127.0.0.1
 
 This application is an offline research prototype and does not
 perform real-time network monitoring or automatic traffic blocking.
+
+## Enhanced FastAPI Deployment and MLOps
+
+Start the FastAPI backend:
+
+    python -m uvicorn api:app --host 127.0.0.1 --port 8000
+
+In a separate terminal, start the API-connected dashboard:
+
+    python -m streamlit run app_api.py --server.address 127.0.0.1 --server.port 8502
+
+- API documentation: http://127.0.0.1:8000/docs
+- Dashboard: http://127.0.0.1:8502
+- Experiment history: http://127.0.0.1:8000/v1/runs
+- [FastAPI Deployment Guide](docs/FASTAPI_DEPLOYMENT_GUIDE.md)
+- [MLOps Verification Report](reports/FastAPI_MLOps_Addendum.md)
