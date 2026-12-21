@@ -1,0 +1,4 @@
+# Supplement the existing KNOWN-WORKING training environment; do not reinstall ML pins.
+# These UI dependencies match the local Streamlit version reported by the author.
+streamlit==1.51.0
+protobuf>=3.20,<7

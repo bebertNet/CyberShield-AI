@@ -122,3 +122,31 @@ This is a controlled, historical benchmark with simulated attack behavior. The t
 ## Attribution and AI disclosure
 
 UNSW-NB15 is attributed to its dataset authors. Consult [the dataset guide and five requested references](docs/DATASET.md) for research-use terms and bibliography. This project does not redistribute the original CSVs or grant dataset rights. ChatGPT assisted in planning, coding, documentation, and presentation drafting; the numerical results are based on executed notebook outputs. The author should inspect and reproduce the work, add their own identity as required, and follow course disclosure requirements.
+
+## Step 8 – Optional Deployment & MLOps
+
+CyberShield AI includes a local Streamlit dashboard for network
+traffic anomaly detection using the trained XGBoost model.
+
+### Launch the application
+
+Install the deployment dependencies:
+
+```bash
+python -m pip install -r requirements-deployment.txt
+```
+
+Run the application:
+
+```bash
+python -m streamlit run app.py --server.address 127.0.0.1
+```
+
+### Deployment resources
+
+- [Deployment Guide](docs/DEPLOYMENT_GUIDE.md)
+- [Deployment & MLOps Notebook](notebooks/08_Deployment_MLOps.ipynb)
+- [Deployment & MLOps Report](reports/Deployment_MLOps_Report.md)
+
+This application is an offline research prototype and does not
+perform real-time network monitoring or automatic traffic blocking.
