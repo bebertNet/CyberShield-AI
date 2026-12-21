@@ -1,0 +1,65 @@
+# Python and notebook environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+# Secrets and private local configurations
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+# Raw and derived datasets (obtain independently from UNSW)
+data/*
+!data/README.md
+*.pcap
+*.pcapng
+*.parquet
+*.feather
+# Local model artifacts; regenerate from Step 4 and Step 5
+models/*
+!models/README.md
+*.joblib
+*.pkl
+*.pickle
+# Per-flow evidence can contain individual data values; keep local
+**/train_split_manifest.csv
+**/test_overlap_mask.csv
+**/test_predictions.csv*
+**/true_alert_shap_values.csv
+**/false_alert_shap_values.csv
+**/shap_examples.csv
+# Outputs of local reruns; use reviewed aggregate snapshots in reports/benchmark
+reports/local_executed/
+# Individual explanation graphics can contain row-level information.
+**/03_false_alert_waterfall.png
+**/03_true_alert_waterfall.png
+**/01_shap_summary.png
+# Common generated archives, office temporary files, IDE and OS files
+*.zip
+*.tar.gz
+~$*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Additional guardrails: old generated report folders are local by default.
+UNSW_NB15_training-set.csv
+UNSW_NB15_testing-set.csv
+reports/step01/
+reports/step02/*
+!reports/step02/data_dictionary.csv
+reports/step03/
+reports/step04/
+reports/step05/
+
+# Temporary and legacy project files
+/config.json
