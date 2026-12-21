@@ -56,5 +56,5 @@ a separate deliverable. No cloud or production deployment is claimed.
 - Automated tests: 12 passed, zero errors.
 - Selected Ruff lint checks: passed.
 - Docker configuration provided; container execution not yet verified.
-- GitHub Actions validation pending.
+- GitHub Actions deployment CI succeeded (commit e784b04, duration 1 minute). One non-fatal Node.js deprecation warning was reported.
 - Deployment is intended for offline analysis and human review.
